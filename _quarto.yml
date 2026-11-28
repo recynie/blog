@@ -33,7 +33,9 @@ website:
 format:
   html:
     theme: zephyr
-    css: styles/colors.css
+    css:
+      - styles/colors.css
+      - styles/content.css
     toc: true
     link-external-icon: true
     html-math-method: mathjax

@@ -1,0 +1,45 @@
+/* Content-driven column widths for generated HTML tables. */
+#quarto-document-content table {
+  table-layout: auto;
+}
+
+#quarto-document-content table col {
+  width: auto !important;
+}
+
+/* Three main rules, with faint guides between data rows. */
+#quarto-document-content table.table {
+  --table-rule: #9ab9d0;
+  border-collapse: collapse;
+  border-block: 1.5px solid var(--table-rule);
+  box-shadow: none;
+}
+
+#quarto-document-content table.table > thead > tr:last-child > * {
+  border-bottom: 1px solid var(--table-rule);
+}
+
+#quarto-document-content table.table > tbody > tr > * {
+  border-bottom: 0.5px solid #eef2f5;
+}
+
+/* Keep wide captioned tables scrollable within narrow screens. */
+#quarto-document-content figure.quarto-float-tbl > div {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Shared muted captions for native and Quarto figures/tables/listings. */
+#quarto-document-content caption,
+#quarto-document-content figcaption,
+#quarto-document-content .quarto-float-caption {
+  color: #748b9c;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+}
+
+#quarto-document-content .quarto-float-caption p {
+  text-align: inherit;
+}

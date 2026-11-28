@@ -21,6 +21,7 @@ images/                             # 站点标识（SVG / PNG favicon）、共�
 styles/                             # 全站配色、首页列表及图库样式
 includes/home.html                  # 首页 Canvas 首屏与文章入口
 scripts/home.js                     # 随机 Perlin 地形入场、鼠标引导平移的等高线、视差与滚动渐显
+styles/content.css                  # 全站表格自适应列宽与图表 caption 样式
 styles/home.css                     # 固定首屏与覆盖式文章列表布局
 includes/mathjax.html               # MathJax mathtools 扩展配置
 _extensions/marimo-team/marimo/      # 随仓库保存的 quarto-marimo 扩展
