@@ -43,14 +43,11 @@
   color: #738796;
   font-size: 0.65rem;
   letter-spacing: 0.22em;
-  text-decoration: none;
   padding: 1rem;
   white-space: nowrap;
 }
 
 .snow-enter span { display: block; text-align: center; margin-top: 0.65rem; }
-.snow-enter:hover { color: var(--site-header-foreground); }
-.snow-enter:focus-visible { outline: 2px solid var(--site-header-foreground); }
 
 .home-page #title-block-header {
   position: relative;
