@@ -9,9 +9,9 @@ listing:
   contents: posts
   sort: "date desc"
   type: default
-  fields: [date, title, description, categories]
+  fields: [date, date-modified, title, description, categories]
   categories: true
-  sort-ui: true
+  sort-ui: [title, date, date-modified]
   filter-ui: true
 page-layout: full
 title-block-banner: true

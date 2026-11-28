@@ -1,3 +1,8 @@
+/* Keep modified dates available for sorting without adding a second visible date. */
+.quarto-listing-default .quarto-post .listing-date-modified {
+  display: none;
+}
+
 /* Full-width title and description, with date and categories in one row. */
 .quarto-listing-default .quarto-post.image-right {
   display: grid;
