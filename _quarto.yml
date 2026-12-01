@@ -37,6 +37,7 @@ format:
       - styles/colors.css
       - styles/content.css
     toc: true
+    cap-location: bottom
     link-external-icon: true
     html-math-method: mathjax
     include-in-header:
