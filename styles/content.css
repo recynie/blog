@@ -23,10 +23,23 @@
   border-bottom: 0.5px solid #eef2f5;
 }
 
-/* Keep wide captioned tables scrollable within narrow screens. */
+/* Keep wide captioned and scroll-wrapped tables scrollable. */
+#quarto-document-content .table-scroll,
 #quarto-document-content figure.quarto-float-tbl > div {
   max-width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#quarto-document-content .table-scroll > table.table {
+  width: max-content;
+  min-width: 100%;
+}
+
+#quarto-document-content .table-scroll > table.table th,
+#quarto-document-content .table-scroll > table.table td {
+  padding-inline: 0.75rem;
+  white-space: nowrap;
 }
 
 /* Shared muted captions for native and Quarto figures/tables/listings. */
