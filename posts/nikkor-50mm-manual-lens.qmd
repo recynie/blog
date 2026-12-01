@@ -1,0 +1,260 @@
+---
+title: '尼康 Nikkor 50mm 系列手动镜头'
+date: '2026-11-30'
+date-modified: '2026-12-01'
+description: |
+    介绍 Nikkor 50mm 系列的多个手动镜头，包括 Nikon Nikkor-S Auto 5cm f/2、Nikon Nikkor-H Auto 50mm f/2、Nikkor-H·C Auto 50mm f/2、Nikon Nikkor AI 50mm f/1.8、Nikon Nikkor AI-S 50mm f/1.8 与 Nikon Series-E 50mm f/1.8 等。
+    我整合了多个相关 blog 的信息，将它们汇总在这里。
+categories:
+- photography
+- lens
+- aiac
+filters:
+- ../scripts/dedup-footnotes.lua
+---
+
+## 型号概览
+
+从 1959 年伴随 Nikon F 登场的 Nikon Nikkor-S Auto 5cm f/2，到持续生产至 2005 年的 Nikon Nikkor AI-S 50mm f/1.8 (New)，尼康在近半个世纪里围绕普及型标准定焦镜头演化出多条分支（大致经历了早期 f/2 金属长筒、Nikon Nikkor AI 50mm f/1.8 金属长筒，再到 Nikon Series-E 50mm f/1.8 与 Nikon Nikkor AI-S 50mm f/1.8 薄型饼干镜头的演进）。由于同为 `50mm f/1.8` 的规格下同时存在 "long nose"、Japan、New 以及定位入门的 Nikon Series-E 50mm f/1.8 等多个版本，这些镜头在选购与资料检索中经常容易混淆。
+
+本文介绍的镜头包括：
+
+- [Nikon Nikkor-S Auto 5cm f/2](https://www.destoutz.ch/lens_5cm_f2_526427.html)，尼康 F 卡口的第一款标准镜头
+- Nikon Nikkor-H Auto 50mm f/2（[前期版](https://www.destoutz.ch/lens_50mm_f2_600114.html)，[后期版](https://www.destoutz.ch/lens_50mm_f2_742114.html)）
+- [Nikkor-H·C Auto 50mm f/2](https://www.destoutz.ch/lens_50mm_f2_2207943.html)
+- [Nikon Nikkor AI 50mm f/1.8](https://www.destoutz.ch/lens_50mm_f1.8_1828564.html)
+- Nikon Nikkor AI-S 50mm f/1.8（又称 Nikon Nikkor AI 50mm f/1.8S）系列，包含多个版本（按开始发售时间由早到晚）：
+    - [Japan](https://www.destoutz.ch/lens_50mm_f1.8_2257006.html)：仅在日本发售
+    - ["long nose"](https://www.destoutz.ch/lens_50mm_f1.8_3209712.html)：前期海外版，镜身较长
+    - [New](https://www.destoutz.ch/lens_50mm_f1.8_4121878.html)：后期海外版
+- Nikon Series-E 50mm f/1.8 有两个版本（没有独立页面，链接为外观图；按开始发售时间由早到晚）：塑料镜身
+    - [black](https://www.photosynthesis.co.nz/nikon/e5018.jpg)：黑色环
+    - [chrome](https://www.photosynthesis.co.nz/nikon/e5018n.jpg)：银色环
+
+## 卡口规格的区别
+
+本文介绍的镜头均使用尼康 F 卡口，但先后跨越了 Non-AI（Auto）、AI 与 AI-S 三代机械联动规范（Nikon Series-E 50mm f/1.8 在卡口规范上归入 AI-S）。厘清卡口差异有助于判断镜头适用的机身范围与测光方式，也能避免装机时的机械冲突[^analog-cafe-review]：
+
+- Non-AI（Auto 系列，对应 Nikon Nikkor-S Auto 5cm f/2、Nikon Nikkor-H Auto 50mm f/2 与 Nikkor-H·C Auto 50mm f/2）：
+  - 用途与兼容性：配合早期外置测光顶（如 Nikon F、早期 F2 Photomic）工作，通过光圈环上的金属拨叉（俗称“兔耳”）传递光圈位置，装好镜头后通常需将光圈环拧至最小再拧回最大以完成最大光圈标定。未经过 AI 改口（即把光圈环后缘按 AI 规格切削出阶梯缺口）的 Non-AI 镜头不要直接强行安装到带有不可折叠 AI 联动拨杆的现代尼康单反机身上，否则光圈环后缘会顶撞甚至损坏机身拨杆。
+  - 外观特征：“兔耳”为实心金属片（无孔）；光圈环仅有一排大号光圈数字；光圈环后缘是一圈平滑连续的金属裙边，没有缺口阶梯。
+- AI（Automatic Indexing，对应 Nikon Nikkor AI 50mm f/1.8）：
+  - 用途与兼容性：1977 年引入的自动最大光圈索引规范，装上镜头即可自动传递最大光圈与当前光圈档位，不再需要手动来回拧动光圈环标定，兼容绝大多数带 AI 联动拨杆的尼康胶片与数码单反机身。
+  - 外观特征：光圈环后缘铣出阶梯状的 AI 联动凸缘（AI 耦合缺口）；光圈环新增第二排小号光圈刻度，供机身取景器光学读数；“兔耳”仍然保留以向后兼容老机身，但两侧钻有两个圆孔（俗称“鼻孔”）。
+- AI-S（Automatic Indexing Shutter，对应 Nikon Nikkor AI-S 50mm f/1.8 各版本与 Nikon Series-E 50mm f/1.8）：
+  - 用途与兼容性：尼康自 1980 年起在部分新款镜头中先行启用、并于 1981 年前后随支持快门优先（S 档）和程序自动曝光（P 档）的新机身正式推广的改进规范。它将卡口内的光圈收缩拨杆改造为与光圈档位呈线性对应，使机身可以精确控制曝光瞬间的实际收缩光圈。Nikon Series-E 50mm f/1.8 也遵循这一规范（其中 chrome 完整加入了 AI-S 标识）。
+  - 外观特征：保留 AI 联动缺口与双排刻度，最小光圈数值（如 f/22）通常涂为橙色（black 尚无橙色涂装）；卡口金属环背面边缘（约 12 点位置、镜头锁止槽旁）增加了一个半圆形信号凹槽供机身识别。由于紧凑化或成本定位，本文中的 Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 仍保留带孔“兔耳”，而 Japan、New 与 Nikon Series-E 50mm f/1.8 均省略了“兔耳”（这也意味着它们无法在仅依靠“兔耳”测光的早期非 AI 机身上实现联动测光）。
+
+[^analog-cafe-review]: 卡口差异与版本辨别参考 [Nikon AI-S Nikkor 50mm 1:1.8 Lens Review: And Its Five Siblings](https://www.analog.cafe/r/nikon-nikkor-50mm-18-lens-review-ka6i) 与 [Nikon Lens Versions and Serial Nos](https://www.photosynthesis.co.nz/nikon/serialno.html)。
+
+## 同型号镜头的版本辨别
+
+同一型号名下的不同子版本在二手市场上最容易混淆，通过外观标识与对焦刻度通常可以直接区分：
+
+- Nikon Nikkor-H Auto 50mm f/2（前期版 vs 后期版）：前期版（1964 年起）前环刻字为“Nippon Kogaku Japan”，对焦环前缘较窄且上面“LENS MADE IN JAPAN”中的字母 M 呈斜边，卡口后端早期无外露螺丝或采用一字螺丝；后期版逐步加宽对焦环并改用直边字母 M 与十字螺丝固定卡口，生产末期前环铭文也由“Nippon Kogaku”过渡为“Nikon”。
+- Nikon Nikkor-H Auto 50mm f/2 vs Nikkor-H·C Auto 50mm f/2：Nikkor-H·C Auto 50mm f/2 在镜头前环型号中增加了代表多层镀膜的“·C”标记（“Nikkor-H·C Auto”），品牌铭文统一为“Nikon”；倾斜观察前镜片时，它呈现多层镀膜特有的琥珀、紫红或绿色反光，区别于 Nikon Nikkor-H Auto 50mm f/2 相对单一的反光色调。
+- Nikon Nikkor AI 50mm f/1.8 vs Nikon Nikkor AI-S 50mm f/1.8 ("long nose")：两者都是金属长筒、带“兔耳”且最近对焦距离同为 0.45 m。最直接的分辨点在卡口与前端轮廓：Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 的最小光圈“22”为橙色且卡口背面带半圆形 AI-S 信号凹槽；此外，Nikon Nikkor AI 50mm f/1.8 前端为平直长筒，Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 前端带有一圈阶梯收口（前段略微收窄），光圈环更窄且对焦行程更短。
+- Nikon Nikkor AI-S 50mm f/1.8 三个版本（Japan vs "long nose" vs New）：
+  - 先区分长筒与薄型："long nose" 卡口外长度约 37 mm 且带“兔耳”；Japan 与 New 均为约 27.5 mm 的饼干形态且没有“兔耳”。
+  - 再区分 Japan 与 New：Japan 的最近对焦距离为 0.45 m，采用橡胶包覆的金属对焦环与金属光圈环，序列号通常以 2 开头；New 的最近对焦距离退回 0.6 m，对焦环与光圈环改用工程塑料一体成型（对焦环无橡胶圈），序列号以 4 开头。由于 Nikon Nikkor AI 50mm f/1.8 与 Nikon Series-E 50mm f/1.8 (chrome) 也存在 2 字头号段，判别时应先核对外观与 0.45 m 对焦刻度，序列号仅作同款内辅助确认。
+- Nikon Series-E 50mm f/1.8（black vs chrome）：前环铭文标注为“Nikon Lens Series E”（而非“Nikkor”），没有“兔耳”且最近对焦为 0.6 m。black 通体为黑色塑料镜筒，体积最紧凑（卡口外仅 24 mm）；chrome 靠近底座处增加了一圈银色抓握环，对焦环外覆橡胶，整体厚度增至与薄型 Nikon Nikkor AI-S 50mm f/1.8 相同的 27.5 mm，序列号段也由 100xxxx–169xxxx 过渡到 170xxxx–299xxxx。
+- 跨型号常见混淆（Nikon Nikkor AI-S 50mm f/1.8 (New) vs Nikon Series-E 50mm f/1.8 (chrome)）：这两款同样是约 27.5 mm 饼干尺寸、无“兔耳”、0.6 m 最近对焦且镜身均带有银色装饰环，极易看错。可直接看前环铭文与对焦环表面：Nikon Nikkor AI-S 50mm f/1.8 (New) 前环刻有“NIKKOR”，对焦环为带硬质棱纹的一体化工程塑料（无橡胶蒙皮）；Nikon Series-E 50mm f/1.8 (chrome) 前环刻有“Nikon Lens Series E”，对焦环外圈包覆橡胶防滑层。
+
+## 详细介绍
+
+下文的光学设计脉络主要参考并整理自尼康《一千零一夜》（横截面图像亦来自该系列），实拍画质、操控手感与日常使用体验则汇总自多篇胶片与转接摄影评测博客。为便于对照，后文用设计 A、B、C 分别指代文中镜头对应的三种光学设计方案。
+
+### Nikon Nikkor-S Auto 5cm f/2
+
+![Cross-sectional view of NIKKOR-S Auto 5cm f/2 lens](https://imaging.nikon.com/imaging/information/story/0002/img/img1.jpg "Cross-sectional view of NIKKOR-S Auto 5cm f/2 lens")
+
+尼康 F 的第一款标准镜头（型号中的 S 源自拉丁词根 Septem，表示 7 片镜片），采用 4 组 6 片的高斯式，前方加一个弱凹片，构成 7 片结构的反对焦镜头（retrofocus type lens，即通过前组负透镜拉长后截距以避开单反反光板）[^nikon-2]。
+
+这支初代标头在远景与夜景下的中心解析力扎实，色彩温润自然[^blog-photo-of-the-life]；9 片光圈叶片在收缩光圈后仍能保持较为圆润的高光光斑，与后来改为 6 片光圈叶片的 Nikon Nikkor-H Auto 50mm f/2 相比，背景过渡更柔和[^blog-minolu]。由于采用早期单层镀膜，强光直入时抗眩光能力较弱[^blog-minolu]，容易产生柔和的古典光晕[^blog-photo-of-the-life]，更适合营造复古氛围或避开强烈逆光拍摄。
+
+### Nikon Nikkor-H Auto 50mm f/2 和 Nikkor-H·C Auto 50mm f/2
+
+![Cross-sectional view of NIKKOR-H Auto 50mm f/2 lens](https://imaging.nikon.com/imaging/information/story/0002/img/img2.jpg "Cross-sectional view of NIKKOR-H Auto 50mm f/2 lens")
+
+这组镜头改用 4 组 6 片的正规高斯式设计（设计 A；H 源自希腊词根 Hexa，表示 6 片镜片），并将焦距标示由厘米改为毫米；随后的 Nikkor-H·C Auto 50mm f/2 则在相同光学结构上升级为多层镀膜（C 表示 Coating），增强了抗眩光性能[^nikon-2]。f/2 的最大光圈使设计师更容易抑制彗差与像场弯曲，因此全开时已有平坦的像场；全开光圈仍留有轻微球差柔光，某些背景下可能出现偏硬或二线性的虚化，收至 f/4–f/5.6 后锐度与反差显著提升[^nikon-2]。
+
+操控上，金属扇形滚花对焦环转动阻尼沉稳扎实，金属机械触感很受偏爱[^blog-k2snd]，常被当作日常主力挂机使用[^blog-35mmc-eight]。成像方面，Nikon Nikkor-H Auto 50mm f/2 从 f/2 全开起就具备良好的中心锐度、轻微暗角与清淡克制的色彩[^blog-35mmc-eight]。升级多层镀膜的 Nikkor-H·C Auto 50mm f/2 保留同一光学结构[^nikon-2]，在暗部细节[^blog-pindelski]、直出反差[^blog-nakagawa]与抗眩光表现[^haw-auto]上都有明显改善；全开拍摄逆光人像时高光会带有一层柔光般的晕染，同时抑制了杂乱鬼影，收两档光圈后画面立刻转为干脆利落[^blog-oldlens]。
+
+### Nikon Nikkor AI 50mm f/1.8 和 Nikon Nikkor AI-S 50mm f/1.8 ("long nose")
+
+1978 年推出 Nikon Nikkor AI 50mm f/1.8 时，尼康将普及型标准镜头的最大光圈由 f/2 提升至 f/1.8，光学结构也由 6 片 4 组调整为 6 片 5 组（设计 B），并延续了未收录于本文的 1974 年 K 版 New Nikkor 50mm f/2 所确立的 0.45 m 最近对焦距离[^nikon-2]。1981 年面向海外市场推出的 Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 沿用相同的光学设计与镀膜，保留金属镜筒、橡胶对焦环和带孔“兔耳”，主要变化集中在 AI-S 线性光圈联动、更短的对焦行程以及前端带台阶收窄的镜筒外观[^haw-ais]。
+
+两支镜头光学设计相同，真正影响手感的区别在于对焦行程：Nikon Nikkor AI 50mm f/1.8 约 210°，Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 约 130°，前者精细微调更从容，后者切换远近对焦更快[^haw-ais]。相比薄型版本，长筒版的对焦环更加宽大，不容易在盲操时误触光圈环，同时深陷的前组镜片在户外拍摄时也能起到一定的遮光保护作用[^haw-ais]。
+
+在成像表现上，这一长筒 6 片 5 组方案在 f/1.8 全开时中心锐度已经可用、边角相对柔和并带有一定暗角[^haw-ai]，且焦外过渡顺滑自然[^blog-35mmc-ai]；收缩至 f/2.8 后中心明显改善，f/4–f/5.6 时边角细节更加完整[^haw-ai]。
+
+### Nikon Series-E 50mm f/1.8
+
+1979 年尼康为轻巧入门的 Nikon EM 机身配套推出 Nikon Series-E 50mm f/1.8[^nikon-60]，整体定位更加廉价、轻便。设计师放弃了长筒方案，重新规划出一套紧凑的 6 片 5 组薄型光学结构（设计 C）[^nikon-60]，并采用工程塑料部件、单层镀膜[^blog-durr-e]与 0.6 m 最近对焦距离以缩短对焦行程和镜身厚度。
+
+black 重量降至约 135 g，对焦环阻尼偏松、塑料感较强[^blog-phillipreeve-e]；1981 年改款为 chrome 后，在靠近底座处增加了金属银色抓握环并外覆橡胶对焦环，视觉上更协调，对焦阻尼也明显更顺滑扎实[^blog-phillipreeve-e]。
+
+Nikon Series-E 50mm f/1.8 与 Nikon Nikkor AI-S 50mm f/1.8 (Japan) 共享基本光学设计[^nikon-60]。全开 f/1.8 时中心锐度已经可用，收小光圈后边缘解析力迅速提升[^blog-phillipreeve-e]，搭配彩色负片也能呈现通透的色彩与极低的畸变[^blog-casual-e]。由于采用单层镀膜[^blog-durr-e]，它在强光源直入下容易出现蓝色鬼影[^haw-e]、雾化与反差下降[^blog-phillipreeve-e]，日常拍摄更适合搭配遮光罩或避开强烈逆光[^blog-casual-e]。
+
+### Nikon Nikkor AI-S 50mm f/1.8 (Japan) 和 Nikon Nikkor AI-S 50mm f/1.8 (New)
+
+在 Nikon Series-E 50mm f/1.8 的薄型结构基础上，Nikon Nikkor AI-S 50mm f/1.8 的紧凑版本先后分化出两种定位截然不同的形态。
+
+Nikon Nikkor AI-S 50mm f/1.8 (Japan)（1980–1982）随日本本土版 Nikon EM 同步推出[^nikon-60]。它在沿用 6 片 5 组薄型光学设计（设计 C）的同时，换用尼康多层镀膜（NIC，Nikon Integrated Coating）、全金属镜筒与橡胶对焦环[^nikon-60]，并将最近对焦距离重新推进至 0.45 m（按 1:6.6 最大放大率计算，最近对焦时的被摄体线性尺寸比 0.6 m 的 New 大约 45%）。它在全开时就能保留良好的中心细节并带有轻微暗角，收至 f/2.8 后反差提高，f/4 画面趋于均匀，f/5.6–f/8 达到全画面均衡表现，同时畸变控制极佳（无限远约 0.1%，近距离在 1% 以内）[^nikon-60]。轻薄金属镜身加上 0.45 m 近摄能力，使它成为 FM/FE 等机械机身上兼顾便携与日常画质的挂机选择[^blog-photossy]；由于对焦时前组镜片大幅前伸，老镜头内部较容易吸入灰尘[^blog-rockwell-pancake]，近摄全开时部分背景也可能出现轻微二线性[^nikon-60]。
+
+Nikon Nikkor AI-S 50mm f/1.8 (New)（1985–2005）在 1985 年后作为全球统一版本同时接替了 "long nose" 与 Japan。它的外观保持了饼干化的紧凑尺寸，但用料与规格向 Nikon Series-E 50mm f/1.8 (chrome) 靠拢：对焦环与光圈环改用带硬质棱纹的一体化工程塑料（取消橡胶圈），最近对焦距离退回 0.6 m[^nikomat-comparison]。实拍中，它在全开时中心锐度扎实[^analog-cafe-review]，收至 f/4–f/11 时风光解析力稳定可靠，整体风格忠实还原现场[^blog-luyckx]，一直作为尼康寿命最长的手动标头之一生产至 2005 年。在镜筒内壁消光、镀膜配置及强逆光下的鬼影与反差控制上，它与 Japan 也存在一定差异[^nikomat-comparison]。
+
+[^blog-photo-of-the-life]: Photo of the Life，《NIKKOR-S Auto 5cm F2 - NIKON F用初代標準レンズ》（全画幅转接实拍与逆光光晕观察）。
+[^blog-minolu]: Minoluの部屋，《Nikkor レンズの世界 第2話 NIKKOR-S Auto 5cm f2》（实拍对比 Nikon Nikkor-S Auto 5cm f/2 的 9 片光圈叶片与 Nikon Nikkor-H Auto 50mm f/2 的 6 片光圈叶片焦外光斑差异）。
+[^blog-k2snd]: note (K2SND)，《[Lens Review] Nikkor-H Auto 50mm F2》（Nikon Nikkor-H Auto 50mm f/2 前期版街拍与机械手感实测）。
+[^blog-35mmc-eight]: David Hume / 35mmc，[Quick Thoughts on Eight of the Nikkor Nifty Fifties](https://www.35mmc.com/17/02/2023/quick-thoughts-on-eight-of-the-nikkor-nifty-fifties-by-david-hume/)（横向比较八款尼康 50mm 标头，评价 Nikon Nikkor-H Auto 50mm f/2 的全开与日常表现）。
+[^haw-auto]: Richard Haw，[Repair: Nikkor-H 50mm f/2 Auto](https://richardhaw.com/2019/02/17/repair-nikkor-h-50mm-f-2-auto/)（外观版本拆解及 Nikon Nikkor-H Auto 50mm f/2 与 Nikkor-H·C Auto 50mm f/2 镀膜/实拍对比，文中提醒部分老样本存在镀膜损伤）。
+[^blog-pindelski]: Thomas Pindelski Photography，[Nikkor-HC Auto 50mm f/2 lens — An ancient lens made even better](https://pindelski.org/Photography/2018/06/01/nikkor-hc-auto-50mm-f2-lens/)（Nikkor-H·C Auto 50mm f/2 反差、暗部与饱和度实拍评价）。
+[^blog-nakagawa]: Koji Nakagawa，《美しい描写が得られる標準レンズ「NIKKOR-HC Auto 50mm f2」実写レビューと作例紹介》。
+[^blog-oldlens]: オールドレンズと私，《【作例あり】Nikkor-HC Auto 50mm F2》（搭配胶片模拟的逆光人像与收缩光圈锐度表现）。
+[^haw-ais]: Richard Haw，[Repair: Nikkor 50mm f/1.8 Ai-S (Long-Nose)](https://richardhaw.com/2020/05/30/repair-nikkor-50mm-f-1-8-ai-s-long-nose/)（Nikon Nikkor AI 50mm f/1.8 与 Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 光学/机械对比，以及长筒版与薄型版的盲操防误触体验）。
+[^haw-ai]: Richard Haw，[Repair: Nikkor 50mm f/1.8 Ai](https://richardhaw.com/2020/05/23/repair-nikkor-50mm-f-1-8-ai/)（长筒版不同光圈下的中心、边角与反差变化）。
+[^blog-35mmc-ai]: 35mmc，[Nikon 50mm f1.8 AI Lens - No. 1761389](https://www.35mmc.com/18/11/2025/nikon-50mm-f1-8-ai-lens-no-1761389/)（Nikon Nikkor AI 50mm f/1.8 的全开锐度与焦外过渡实拍评价）。
+[^blog-phillipreeve-e]: Phillipreeve.net，[Review: Nikon 50mm 1.8 Series E](https://phillipreeve.net/blog/review-nikon-50mm-1-8-series-e/)（Nikon Series-E 50mm f/1.8 (black) 与 (chrome) 外观/手感差异及全画幅转接锐度与抗眩光测试）。
+[^blog-durr-e]: Matthew Durr Photography，[Lens Review: Nikon 50mm f/1.8 Series E](https://matthewdurrphotography.wordpress.com/2012/06/23/lens-review-nikon-50mm-f1-8-series-e/)（Nikon Series-E 50mm f/1.8 单层镀膜与 chrome 版本说明）。
+[^blog-casual-e]: Casual Photophile，《Nikon Series E 50mm F/1.8 Lens Review - Value Proposition》（Nikon Series-E 50mm f/1.8 (chrome) 胶片实拍色彩与畸变评价）。
+[^haw-e]: Richard Haw，[Repair: Nikon 50mm f/1.8 Series-E](https://richardhaw.com/2018/12/04/repair-nikon-50mm-f-1-8-series-e/)（Nikon Series-E 50mm f/1.8 强光源下的蓝色鬼影与抗眩光观察）。
+[^blog-rockwell-pancake]: Ken Rockwell，[Nikon 50mm f/1.8 AI-s Pancake Review](https://www.kenrockwell.com/nikon/50mm-f18-ais-pancake.htm)（Nikon Nikkor AI-S 50mm f/1.8 (Japan) 便携性、画质与对焦前伸吸灰提醒）。
+[^blog-photossy]: PHOTOSSY，《Ai Nikkor 50mm f/1.8S を買ってみた》（Nikon Nikkor AI-S 50mm f/1.8 (Japan) 日常随身抓拍体验）。
+[^blog-luyckx]: Alex Luyckx Blog，[Optical Review Blog No. 31 – Nikon AI-S Nikkor 50mm 1:1.8](http://www.alexluyckx.com/blog/2022/07/18/optical-review-blog-no-31-nikon-ai-s-nikkor-50mm-11-8/)（Nikon Nikkor AI-S 50mm f/1.8 (New) 胶片实拍与风光解析力评价）。
+[^nikomat-comparison]: Nikon Nikkor AI-S 50mm f/1.8 (Japan) 与 Nikon Nikkor AI-S 50mm f/1.8 (New) 在镜筒材质、镀膜与逆光表现上的对比参见 [Ai-S 50mm F1.8 国内版とＵＳ版の相違点 | Variations of Ai-S 50mm F1.8](https://nikomat.org/lens/5018/index.html)。
+
+## 主要参数
+
+下文按“生产年代”“尺寸与重量”和“主要参数和信息”汇总各版本的规格数据。其中“尺寸与重量”侧重卡口外突出长度与镜头总长，而“主要参数和信息”中的尺寸与重量来自 Roland Vink 的规格整理，两者因测量基准与数据源不同存在数毫米及数克差异。
+
+### 生产年代
+
+::: {.table-scroll}
+
+| 款式 | 开始生产时间（约） | 结束生产时间（约） | 尼康官方的发售时间信息 [^nikon-date-range-data-source] |
+| --- | --- | --- | --- |
+| Nikon Nikkor-S Auto 5cm f/2 | 1959-06 | 1963 | 1959 年 6 月上市[^nikon-2] |
+| Nikon Nikkor-H Auto 50mm f/2 (前期版) | 1964-01 | 1967-02 | 1964 年 1 月上市[^nikon-2] |
+| Nikon Nikkor-H Auto 50mm f/2 (后期版) | 1967-03 | 1972-09 | 无 |
+| Nikkor-H·C Auto 50mm f/2 | 1972-12 | 1974-10 | 1972 年 12 月上市[^nikon-2] |
+| Nikon Nikkor AI 50mm f/1.8 | 1978-01 | 1982-10 | 1978 年推出[^nikon-2] |
+| Nikon Series-E 50mm f/1.8 (black) | 1979-03 | 1981-03 | 1979 年推出[^nikon-60] |
+| Nikon Nikkor AI-S 50mm f/1.8 (Japan) | 1980 | 1982-10 | 1980 年推出（随日本 Nikon EM 发售）[^nikon-60] |
+| Nikon Series-E 50mm f/1.8 (chrome) | 1981-05 | 1985 | 无 |
+| Nikon Nikkor AI-S 50mm f/1.8 ("long nose") | 1981-07 | 1985-09 | 无 |
+| Nikon Nikkor AI-S 50mm f/1.8 (New) | 1985-08 | 2005 | 无 |
+
+: 各版本的生产年代范围与官方发售时间；生产年代数据来自 [Roland Vink 的 Nikon Lenses 列表](https://www.photosynthesis.co.nz/nikon/lenses.html)。 {#tbl-production-dates}
+
+:::
+
+[^nikon-date-range-data-source]: 来自[Nikkor一千零一夜](https://imaging.nikon.com/imaging/information/story/)文章[No.2](https://imaging.nikon.com/imaging/information/story/0002/index.html)和[No.60](https://imaging.nikon.com/imaging/information/story/0060/index.html)。
+[^nikon-2]: [NIKKOR — The Thousand and One Nights No.2: AI Nikkor 50mm F2](https://imaging.nikon.com/imaging/information/story/0002/index.html)。
+[^nikon-60]: [NIKKOR — The Thousand and One Nights No.60: AI NIKKOR 50mm f/1.8S](https://imaging.nikon.com/imaging/information/story/0060/index.html)。
+
+### 尺寸与重量
+
+::: {.table-scroll}
+
+| 型号／主要版本 | 重量，约 | 卡口外长度 | 总长 |
+|---|---:|---:|---:|
+| Nikon Nikkor-S Auto 5cm f/2 | 200 g | 38 mm | 50 mm |
+| Nikon Nikkor-H Auto 50mm f/2 (前期版) | 200 g | 37.4 mm | 47 mm |
+| Nikon Nikkor-H Auto 50mm f/2 (后期版) | 205 g | 38.5 mm | 48 mm |
+| Nikkor-H·C Auto 50mm f/2 | 205 g | 38.5 mm | 48 mm |
+| Nikon Nikkor AI 50mm f/1.8 | 220 g | 37 mm | 48 mm |
+| Nikon Nikkor AI-S 50mm f/1.8 (Japan) | 170 g [^different-data] | 27.5 mm | 36.5 mm |
+| Nikon Nikkor AI-S 50mm f/1.8 ("long nose") | 210 g | 37 mm | 48 mm |
+| Nikon Nikkor AI-S 50mm f/1.8 (New) | 145 g | 27.5 mm | 36.5 mm |
+| Nikon Series-E 50mm f/1.8 (black) | 135 g | 24 mm | 33 mm |
+| Nikon Series-E 50mm f/1.8 (chrome) | 155 g | 27.5 mm | 36.5 mm |
+
+: 各版本的尺寸（卡口外长度与总长）与重量；由 ChatGPT Pro 整理（未经核实），主要数据来自 [Roland Vink 的规格资料](https://johnmeister.com/tech/NIKON/www.photosynthesis.co.nz/nikon/specs.html)，Nikon Nikkor AI-S 50mm f/1.8 (New) 的关键数值另以 [Nikon Catalog](https://media.flixcar.com/f360cdn/Nikon-1711170758-778781895.pdf) 核实。 {#tbl-size-weights}
+
+:::
+
+### 主要参数和信息
+
+::: {.table-scroll}
+
+| 镜头型号与版本 | 生产年份 | 序列号范围 [^serial-number] | 光学结构／设计 [^optical-design] | 镀膜 | 光圈叶片数 | 最小光圈 | 最近对焦距离 | 滤镜口径 | 尺寸 (直径×长度) | 重量 | 遮光罩 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nikon Nikkor-S Auto 5cm f/2 | 1959–1963 | 520101 – 567399 | 7片5组 | 单层 | 9片 | f/16 | 0.6 m | 52 mm | 64 × 45 mm | 225 g | 金属旋入式 (F) |
+| Nikon Nikkor-H Auto 50mm f/2 (前期版) | 1964–1967 | 600101 – 740665 | 6片4组／A | 单层 | 6片 | f/16 | 0.6 m | 52 mm | 64.5 × 46.5 mm | 205 g | 金属旋入式 / HS-2 |
+| Nikon Nikkor-H Auto 50mm f/2 (后期版) | 1967–1972 | 740701 – 1179849 | 6片4组／A | 单层 | 6片 | f/16 | 0.6 m | 52 mm | 64.5 × 46.5 mm | 205 g | HS-2 / HS-6 |
+| Nikkor-H·C Auto 50mm f/2 | 1972–1974 | 2000001 – 2269999 | 6片4组／A | 多层 | 6片 | f/16 | 0.6 m | 52 mm | 64.5 × 46.5 mm | 210 g | HS-2 / HS-6 |
+| Nikon Nikkor AI 50mm f/1.8 | 1978–1982 | 1750001 – 2012999 | 6片5组／B | 多层 | 7片 | f/22 | 0.45 m | 52 mm | 64.5 × 43.5 mm | 220 g | HS-11 |
+| Nikon Nikkor AI-S 50mm f/1.8 (Japan) | 1980–1982 | 2050001 – 2274999 | 6片5组／C | 多层 | 7片 | f/22 | 0.45 m | 52 mm | 63 × 31 mm | 170 g [^different-data] | HS-11 / HR-4 |
+| Nikon Nikkor AI-S 50mm f/1.8 ("long nose") | 1981–1985 | 3135001 – 3304999 | 6片5组／B | 多层 | 7片 | f/22 | 0.45 m | 52 mm | 64 × 40.5 mm | 210 g | HS-11 |
+| Nikon Nikkor AI-S 50mm f/1.8 (New) | 1985–2005 | 4000001 – 4414999 | 6片5组／C | 多层 | 7片 | f/22 | 0.6 m | 52 mm | 63 × 31.5 mm | 155 g | HR-4 / HR-2 |
+| Nikon Series-E 50mm f/1.8 (black) | 1979–1981 | 1000001 – 1699999 | 6片5组／C | 单层 | 7片 | f/22 | 0.6 m | 52 mm | 62.5 × 31 mm | 135 g | HR-4 |
+| Nikon Series-E 50mm f/1.8 (chrome) | 1981–1985 | 1700001 – 2999999 | 6片5组／C | 单层 | 7片 | f/22 | 0.6 m | 52 mm | 62.5 × 31 mm | 155 g | HR-4 |
+
+: 各型号及版本的主要参数与规格；数据主要来自 [Roland Vink 的 Nikon Lenses 数据库](http://photosynthesis.co.nz/nikon/specs.html)。 {#tbl-lens-specs}
+
+:::
+
+[^serial-number]: 序列号信息太复杂了，这里列出的可能不准，详情参考[Nikon Lens Versions and Serial Nos](https://www.photosynthesis.co.nz/nikon/serialno.html)。
+[^optical-design]: A、B、C 用于区分不同的光学设计方案，相同的数量也可能是不同的光学设计方案。A 为 Nikon Nikkor-H Auto 50mm f/2 与 Nikkor-H·C Auto 50mm f/2 的 6 片 4 组设计；B 为 Nikon Nikkor AI 50mm f/1.8 与 Nikon Nikkor AI-S 50mm f/1.8 ("long nose") 的 6 片 5 组设计；C 为 Nikon Series-E 50mm f/1.8 与薄型 Nikon Nikkor AI-S 50mm f/1.8（Japan／New）的 6 片 5 组薄型化设计。
+[^different-data]: 有不同说法：[170g](https://www.photosynthesis.co.nz/nikon/lenses.html), [170g（实测174.6g）](https://www.photosynthesis.co.nz/nikon/lenses.html), [weight approx. 155g](https://www.destoutz.ch/lens_50mm_f1.8_2257006.html)。这里取看起来靠谱的170g。
+
+## LLM Usage Statement
+
+使用 ChatGPT Pro和Gemini Auto调研了
+
+- 各型号的版本
+- 各版本的尺寸信息
+
+
+使用Gemini Auto整理了
+
+- Roland Vink的[Nikon Lenses数据库](http://photosynthesis.co.nz/nikon/specs.html)列举的主要参数
+- 多个blog中的镜头测试、评价、使用体验等信息（“[详细介绍](#详细介绍)”一节）
+
+使用Antigravity CLI (Gemini 4 Hydrogen high)辅助撰写post。
+
+## References
+
+各版本对比和各个版本差异：
+
+- AI-S 50mm f/1.8 的介绍，包含不同版本的差异比较：
+    - [Nikon AI-S Nikkor 50mm 1:1.8 Lens Review: And Its Five Siblings](https://www.analog.cafe/r/nikon-nikkor-50mm-18-lens-review-ka6i) 介绍了Non-AI/AI/AI-S镜头的区别和适用范围的差异，区分6种Nikkor 50mm手动镜头的方法，Series-E 50mm和Nikkor 50mm的差异，以及成像质量（提供样片，高清图需要会员）。
+    - [Nikon’s ‘Nifty Fifty’ – understanding the 50mm f/1.8 AIS | Grays of Westminster](https://blog.graysofwestminster.co.uk/2023/02/15/nikons-nifty-fifty-understanding-the-50mm-f-1-8-ais/)，提供镜头外观图，没有样片，似乎无法加载图片。
+- 多款 Nikkor 50mm 手动镜头的介绍，包含AI/AI-S版本的50mm f/1.2S, 50mm f/1.4, 50mm f/1.8 (3 versions)：[Nikkor 50mm f/1.4 Ai-S & 50mm f/1.2 Ai-S Standard Lenses - Version History in Ai-S Nikkor- Part VI](https://mir.com.my/rb/photography/companies/nikon/nikkoresources/50mmnikkor/index6.htm)，繁体中文翻译[Hsuzero @ Blogger: [Ref.]那段光輝的日子！Nikon Nikkor標準鏡介紹\_07](https://hsuzero.blogspot.com/2010/03/refnikon-nikkor07.html)（额外提供序列号信息）。提供镜头参数，有镜头外观图，没有样片。但它的正文对各个型号的标注不够明确，因此难以判断它正文中的信息是否正确（已经发现了错误信息 [^incorrect-desc] ），故不将它作为主要信源。
+- AI-S日版和海外版的差异：[Ai-S 50mm F1.8 国内版とＵＳ版の相違点 | Variations of Ai-S 50mm F1.8](https://nikomat.org/lens/5018/index.html)
+
+镜头使用体验、评测、blog来源：
+
+- Nikon Nikkor-S Auto 5cm f/2：
+    - Photo of the Life：《NIKKOR-S Auto 5cm F2 - NIKON F用初代標準レンズ》，全画幅转接实拍与逆光光晕观察。
+    - Minoluの部屋：《Nikkor レンズの世界 第2話 NIKKOR-S Auto 5cm f2》，对比 Nikon Nikkor-S Auto 5cm f/2 与 Nikon Nikkor-H Auto 50mm f/2 的光圈叶片焦外差异。
+- Nikon Nikkor-H Auto 50mm f/2 与 Nikkor-H·C Auto 50mm f/2：
+    - note (K2SND)：《[Lens Review] Nikkor-H Auto 50mm F2》，前期版街拍与机械手感实测。
+    - David Hume / 35mmc：[Quick Thoughts on Eight of the Nikkor Nifty Fifties](https://www.35mmc.com/17/02/2023/quick-thoughts-on-eight-of-the-nikkor-nifty-fifties-by-david-hume/)，八款尼康 50mm 标头横评。
+    - Richard Haw：[Repair: Nikkor-H 50mm f/2 Auto](https://richardhaw.com/2019/02/17/repair-nikkor-h-50mm-f-2-auto/)，拆解及两个版本的镀膜与实拍对比。
+    - Thomas Pindelski Photography：[Nikkor-HC Auto 50mm f/2 lens — An ancient lens made even better](https://pindelski.org/Photography/2018/06/01/nikkor-hc-auto-50mm-f2-lens/)，Nikkor-H·C Auto 50mm f/2 实拍反差与暗部评价。
+    - Koji Nakagawa：《美しい描写が得られる標準レンズ「NIKKOR-HC Auto 50mm f2」実写レビューと作例紹介》。
+    - オールドレンズと私：《【作例あり】Nikkor-HC Auto 50mm F2》，逆光人像与收缩光圈锐度表现。
+- Nikon Nikkor AI 50mm f/1.8 与 Nikon Nikkor AI-S 50mm f/1.8 ("long nose")：
+    - Richard Haw：[Repair: Nikkor 50mm f/1.8 Ai](https://richardhaw.com/2020/05/23/repair-nikkor-50mm-f-1-8-ai/)，各光圈下的中心、边角与反差变化。
+    - Richard Haw：[Repair: Nikkor 50mm f/1.8 Ai-S (Long-Nose)](https://richardhaw.com/2020/05/30/repair-nikkor-50mm-f-1-8-ai-s-long-nose/)，长筒版光学/机械对比及与薄型版的操控差异。
+    - 35mmc：[Nikon 50mm f1.8 AI Lens - No. 1761389](https://www.35mmc.com/18/11/2025/nikon-50mm-f1-8-ai-lens-no-1761389/)，Nikon Nikkor AI 50mm f/1.8 的全开锐度与焦外过渡实拍评价。
+- Nikon Series-E 50mm f/1.8：
+    - Matthew Durr Photography：[Lens Review: Nikon 50mm f/1.8 Series E](https://matthewdurrphotography.wordpress.com/2012/06/23/lens-review-nikon-50mm-f1-8-series-e/)，单层镀膜与 chrome 版本说明。
+    - Phillipreeve.net：[Review: Nikon 50mm 1.8 Series E](https://phillipreeve.net/blog/review-nikon-50mm-1-8-series-e/)，black 与 chrome 的外观手感差异及全画幅转接测试。
+    - Casual Photophile：《Nikon Series E 50mm F/1.8 Lens Review - Value Proposition》，chrome 版胶片实拍色彩与畸变评价。
+    - Richard Haw：[Repair: Nikon 50mm f/1.8 Series-E](https://richardhaw.com/2018/12/04/repair-nikon-50mm-f-1-8-series-e/)，强光源下的蓝色鬼影与抗眩光观察。
+- Nikon Nikkor AI-S 50mm f/1.8 (Japan) 与 Nikon Nikkor AI-S 50mm f/1.8 (New)：
+    - PHOTOSSY：《Ai Nikkor 50mm f/1.8S を買ってみた》，Japan 版日常抓拍体验。
+    - Ken Rockwell：[Nikon 50mm f/1.8 AI-s Pancake Review](https://www.kenrockwell.com/nikon/50mm-f18-ais-pancake.htm)，Japan 版便携性、画质与对焦前伸吸灰提醒。
+    - Alex Luyckx Blog：[Optical Review Blog No. 31 – Nikon AI-S Nikkor 50mm 1:1.8](http://www.alexluyckx.com/blog/2022/07/18/optical-review-blog-no-31-nikon-ai-s-nikkor-50mm-11-8/)，New 版胶片实拍与风光解析力评价。
+
+镜头参数参考资料：
+
+- 相关的[Nikkor一千零一夜](https://imaging.nikon.com/imaging/information/story/)文章：
+    - Auto & AI系列镜头: [No.2](https://imaging.nikon.com/imaging/information/story/0002/index.html)
+    - AI-S系列镜头: [No.60](https://imaging.nikon.com/imaging/information/story/0060/index.html)
+- 镜头参数信源：Roland Vink的[Nikon Lenses数据库](http://photosynthesis.co.nz/nikon/specs.html)
+
+[^incorrect-desc]: 目前已经发现一个问题。“[Nikon Nikkor 50mm f/1.8s Mark III 標準鏡頭]”一节提到“MK III鏡頭的最近對焦距離縮短至0.45m(1.5ft)，前面說的50mm f/1.8s MK II與E系列的50mm f/1.8s一樣最近對焦距離是0.6m(2ft)”，但实际上“50mm f/1.8s MK II”的最近对焦距离不是0.6m，而是0.45m。参考文末的序列号信息“Nikkor 50mm f/1.8 Ai-S MkII 50/1.8 S (2050972 - 2266119) 1980 - ? ”，其对应的序列号为2xxxxxx，在メルカリ上找到的对应序列号的镜头，其最近对焦距离是0.45m（根据对焦环标记）。另外，Nikon Nikkor AI-S 50mm f/1.8 的 Japan 与 "long nose" 最近对焦距离均为 0.45m（仅 1985 年后推出的 New 才改回 0.6m），因此上文“MK II”对应的 1980 年 Japan 不存在最近对焦距离 0.6m 的版本。
