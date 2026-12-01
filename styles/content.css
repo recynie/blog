@@ -1,6 +1,7 @@
-/* Content-driven column widths for generated HTML tables. */
+/* Content-driven column widths and bottom captions for generated HTML tables. */
 #quarto-document-content table {
   table-layout: auto;
+  caption-side: bottom;
 }
 
 #quarto-document-content table col {
@@ -24,22 +25,35 @@
 }
 
 /* Keep wide captioned and scroll-wrapped tables scrollable. */
-#quarto-document-content .table-scroll,
+#quarto-document-content .table-scroll:not(:has(> .quarto-float)),
 #quarto-document-content figure.quarto-float-tbl > div {
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
 
-#quarto-document-content .table-scroll > table.table {
+#quarto-document-content .table-scroll table.table {
   width: max-content;
   min-width: 100%;
 }
 
-#quarto-document-content .table-scroll > table.table th,
-#quarto-document-content .table-scroll > table.table td {
+#quarto-document-content .table-scroll table.table th,
+#quarto-document-content .table-scroll table.table td {
   padding-inline: 0.75rem;
   white-space: nowrap;
+}
+
+/* Place figure and table captions below their content. */
+#quarto-document-content figure.quarto-float {
+  display: flex;
+  flex-direction: column;
+}
+
+#quarto-document-content figure.quarto-float > figcaption.quarto-float-caption {
+  order: 2;
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+  padding-top: 0.25rem;
 }
 
 /* Shared muted captions for native and Quarto figures/tables/listings. */
